@@ -1,0 +1,27 @@
+# BLIP Fine-tuning Requirements
+# Install on RTX 3090 machine with CUDA support
+
+# PyTorch with CUDA support (choose based on your CUDA version)
+# For CUDA 11.8:
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Transformers and related
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Progress bars and utilities
+tqdm>=4.65.0
+
+# Data handling
+numpy>=1.24.0
+
+# Optional: Experiment tracking
+wandb>=0.15.0
+
+# Optional: Better performance
+bitsandbytes>=0.41.0  # For 8-bit optimization

@@ -1,0 +1,116 @@
+# ==========================================
+# BLIP Fine-tuning - Large Files
+# ==========================================
+
+# Model files (5 GB total - DON'T COMMIT!)
+finetune_blip/blip_finetuned/
+finetune_blip/model_cache/
+
+# Virtual environment (2 GB - DON'T COMMIT!)
+finetune_blip/venv/
+
+# Test outputs (generated files)
+finetune_blip/comparison_results.txt
+finetune_blip/test_results.txt
+
+# ==========================================
+# Python General
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+venv/
+env/
+ENV/
+.venv
+
+# ==========================================
+# Model files (anywhere in repo)
+# ==========================================
+*.bin
+*.safetensors
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.pt
+model_cache/
+models/
+
+# ==========================================
+# Datasets (LARGE - DON'T COMMIT!)
+# ==========================================
+flickr8k/
+flickr30k/
+coco/
+data/
+datasets/
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+
+# ==========================================
+# Compressed files
+# ==========================================
+*.zip
+*.tar.gz
+*.tar
+*.rar
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Logs & Outputs
+# ==========================================
+*.log
+*.txt.log
+comparison_results.txt
+test_results.txt
+
+# ==========================================
+# Database
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Alembic
+# ==========================================
+alembic/versions/__pycache__/
